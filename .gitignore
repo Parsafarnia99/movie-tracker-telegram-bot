@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal watch data & IMDb exports
+taste_profile.json
+ratings.csv
+watchlist.csv
+*.csv
