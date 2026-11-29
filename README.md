@@ -40,3 +40,45 @@ A self-hosted Telegram bot written in Python that imports your personal **IMDb r
 1. Install Python 3.11+ and run:
    ```bash
    pip install -r requirements.txt
+
+
+Set your environment variables:
+Windows (Command Prompt):
+
+DOS
+set TELEGRAM_BOT_TOKEN=your_telegram_token
+set TMDB_API_KEY=your_tmdb_key
+set OMDB_API_KEY=your_omdb_key
+set WATCH_REGION=US
+python movie_bot.py
+
+macOS / Linux:
+
+Bash
+export TELEGRAM_BOT_TOKEN="your_telegram_token"
+export TMDB_API_KEY="your_tmdb_key"
+export OMDB_API_KEY="your_omdb_key"
+export WATCH_REGION="US"
+python movie_bot.py
+
+Option B: Deploy 24/7 on Railway
+Fork this repository to your own GitHub account.
+
+Create a new project on railway.com from your forked repo.
+
+Attach a Volume mounted at /data.
+
+Add these Variables in your Railway service:
+
+TELEGRAM_BOT_TOKEN
+
+TMDB_API_KEY
+
+OMDB_API_KEY
+
+DATA_DIR=/data
+
+WATCH_REGION=US (or your two-letter country code)
+
+Step 3: Import Your IMDb Watch History
+Go to IMDb → Your Ratings (and Your Watchlist) → click the three-dot menu → Export to download ratings.csv and watchlist.csv.
