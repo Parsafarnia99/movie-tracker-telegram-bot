@@ -9,6 +9,9 @@ A self-hosted Telegram bot written in Python that imports your personal **IMDb r
 - **Personalized Recommendations & Alerts:** `/recommend` suggests movies and series based on your top-rated genres and favorite people, while `/upcoming` tracks new releases starring your favorite actors.
 - **Personal Stats & 10/10 Hall of Fame:** `/stats` displays your movie vs. series breakdown, rating distribution, top genres, and a clickable **🏆 10/10 Hall of Fame**.
 - **24/7 Cloud Ready:** Includes `Dockerfile`, `Procfile`, and `requirements.txt` for Railway, Render, or local execution.
+<img width="359" height="290" alt="Movie_Bot3" src="https://github.com/user-attachments/assets/aee81641-909e-4630-8967-3e6212418150" />
+<img width="371" height="271" alt="Movie_Bot2" src="https://github.com/user-attachments/assets/53b1dd64-a836-4bd5-ad5b-2cc38ae05636" />
+<img width="305" height="164" alt="Movie_Bot1" src="https://github.com/user-attachments/assets/9791b23d-4f9d-465c-a1ab-d6232cbd846c" />
 
 ---
 
